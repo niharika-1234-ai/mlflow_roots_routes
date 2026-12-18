@@ -1,0 +1,45 @@
+name: MLOps CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Train model and run tests
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: RootsRoutes_MLOps
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: RootsRoutes_MLOps/requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Ensure saved model is available
+        run: |
+          if [ ! -f models/tourism_recommender.joblib ] || [ ! -f models/model_config.json ]; then
+            echo "Model files missing. Training model..."
+            python -m src.train
+          else
+            echo "Saved model files found."
+          fi
+
+      - name: Run complete test suite
+        run: python -m pytest -ra tests
