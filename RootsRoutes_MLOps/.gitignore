@@ -1,0 +1,29 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and local configuration
+.env
+.env.*
+!.env.example
+
+# Test, notebook, and editor caches
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+
+# MLflow tracking data and local databases
+mlruns/
+mlflow.db
+mlflow.db-*
+
+# Generated report artifacts
+reports/generated/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

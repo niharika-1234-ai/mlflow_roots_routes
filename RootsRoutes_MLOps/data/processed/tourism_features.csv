@@ -1,0 +1,11 @@
+destination_name,estimated_budget,recommended_duration,nature_score,culture_score,adventure_score,eco_score,accessibility_score,category_Dam and water,category_Religious and hill trekking,category_Scenic,category_Spiritual,category_Waterfall,category_Wildlife,district_Deoghar,district_Dhanbad,district_East Singhbhum,district_Giridih,district_Latehar,district_Ramgarh,district_Ranchi
+Hundru Falls,1200,1,5,0,4,4,3,0,0,0,0,1,0,0,0,0,0,0,0,1
+Dassam Falls,1000,1,5,0,3,4,3,0,0,0,0,1,0,0,0,0,0,0,0,1
+Betla National Park,3000,2,5,1,4,5,2,0,0,0,0,0,1,0,0,0,0,1,0,0
+Netarhat,2500,2,5,1,2,4,2,0,0,1,0,0,0,0,0,0,0,1,0,0
+Patratu Valley,1200,1,4,1,3,3,4,0,0,1,0,0,0,0,0,0,0,0,1,0
+Deoghar,3000,2,1,5,1,2,4,0,0,0,1,0,0,1,0,0,0,0,0,0
+Parasnath Hills,2200,2,3,4,4,4,1,0,1,0,0,0,0,0,0,0,1,0,0,0
+Maithon Dam,1800,1,4,1,3,3,4,1,0,0,0,0,0,0,1,0,0,0,0,0
+Jonha Falls,1100,1,5,1,3,4,3,0,0,0,0,1,0,0,0,0,0,0,0,1
+Dalma Wildlife Sanctuary,2200,2,5,1,3,5,2,0,0,0,0,0,1,0,0,1,0,0,0,0

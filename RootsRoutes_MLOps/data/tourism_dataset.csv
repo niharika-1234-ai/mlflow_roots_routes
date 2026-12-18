@@ -1,0 +1,11 @@
+destination_name,category,district,estimated_budget,recommended_duration,nature_score,culture_score,adventure_score,eco_score,accessibility_score,source_url
+Hundru Falls,Waterfall,Ranchi,1200,1,5,0,4,4,3,https://ranchi.nic.in/tourist-place/hundru-waterfall/
+Dassam Falls,Waterfall,Ranchi,1000,1,5,0,3,4,3,https://ranchi.nic.in/tourist-place/dassam-fall/
+Betla National Park,Wildlife,Latehar,3000,2,5,1,4,5,2,https://latehar.nic.in/tourist-place/betla-national-park/
+Netarhat,Scenic,Latehar,2500,2,5,1,2,4,2,https://latehar.nic.in/tourist-places/
+Patratu Valley,Scenic,Ramgarh,1200,1,4,1,3,3,4,https://ramgarh.nic.in/tourist-place/patratu-dam/
+Deoghar,Spiritual,Deoghar,3000,2,1,5,1,2,4,https://deoghar.nic.in/tourist-places/
+Parasnath Hills,Religious and hill trekking,Giridih,2200,2,3,4,4,4,1,https://giridih.nic.in/tourist-place/parasnath/
+Maithon Dam,Dam and water,Dhanbad,1800,1,4,1,3,3,4,https://dhanbad.nic.in/tourist-place/maithon-dam/
+Jonha Falls,Waterfall,Ranchi,1100,1,5,1,3,4,3,https://ranchi.nic.in/tourist-place/jonha-fall/
+Dalma Wildlife Sanctuary,Wildlife,East Singhbhum,2200,2,5,1,3,5,2,https://jamshedpur.nic.in/tourist-place/dalma-wild-life-sanctuary/

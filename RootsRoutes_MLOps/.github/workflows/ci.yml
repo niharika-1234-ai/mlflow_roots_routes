@@ -1,0 +1,41 @@
+name: MLOps CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Train model and run tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Ensure saved model is available for API tests
+        run: |
+          if [ ! -f models/tourism_recommender.joblib ] || [ ! -f models/model_config.json ]; then
+            echo "Saved model files are missing; training the recommender for API tests."
+            python -m src.train
+          else
+            echo "Using the saved model files from the repository."
+          fi
+
+      - name: Run complete test suite
+        run: python -m pytest -ra tests

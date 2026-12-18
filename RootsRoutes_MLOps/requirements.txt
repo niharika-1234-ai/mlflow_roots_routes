@@ -1,0 +1,7 @@
+Flask
+pandas
+numpy
+scikit-learn
+mlflow>=3.18.2,<4.0
+joblib
+pytest

@@ -1,0 +1,59 @@
+{
+  "algorithm": "sklearn.neighbors.NearestNeighbors",
+  "budget_policy": "exclude destinations with estimated_budget above user budget",
+  "dataset_path": "data\\tourism_dataset.csv",
+  "dataset_sha256": "b8e7473b05bca4cdf316553c259aa498c84a9ca0081f87119e0fdeffe28d4d44",
+  "default_top_k": 3,
+  "destination_count": 10,
+  "example_top_k": 5,
+  "feature_columns": [
+    "estimated_budget",
+    "recommended_duration",
+    "nature_score",
+    "culture_score",
+    "adventure_score",
+    "eco_score",
+    "accessibility_score"
+  ],
+  "library_versions": {
+    "joblib": "1.6.0",
+    "mlflow": "3.18.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "python": "3.13.5",
+    "scikit_learn": "1.10.0"
+  },
+  "metric": "cosine",
+  "mlflow_experiment_name": "Jharkhand_Tourism_Recommendation",
+  "model_name": "roots_routes_content_knn",
+  "model_version": "1.0.0",
+  "n_neighbors": 10,
+  "preprocessing_summary": {
+    "duplicate_destinations_removed": 0,
+    "input_columns": 11,
+    "input_rows": 10,
+    "missing_destination_names_removed": 0,
+    "missing_values_before": {
+      "accessibility_score": 0,
+      "adventure_score": 0,
+      "category": 0,
+      "culture_score": 0,
+      "destination_name": 0,
+      "district": 0,
+      "eco_score": 0,
+      "estimated_budget": 0,
+      "nature_score": 0,
+      "recommended_duration": 0,
+      "source_url": 0
+    },
+    "output_columns": 21,
+    "output_rows": 10
+  },
+  "random_seed": null,
+  "scaled_columns": [
+    "estimated_budget",
+    "recommended_duration"
+  ],
+  "score_scale": 5.0,
+  "search_algorithm": "brute"
+}
